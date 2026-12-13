@@ -1,0 +1,354 @@
+{
+  "track_id": {
+    "type": "categorical",
+    "unique_count": 114000,
+    "top_values": [
+      [
+        "296",
+        1
+      ],
+      [
+        "467",
+        1
+      ],
+      [
+        "675",
+        1
+      ],
+      [
+        "691",
+        1
+      ],
+      [
+        "829",
+        1
+      ],
+      [
+        "1090",
+        1
+      ],
+      [
+        "1159",
+        1
+      ],
+      [
+        "1436",
+        1
+      ],
+      [
+        "1512",
+        1
+      ],
+      [
+        "1572",
+        1
+      ]
+    ],
+    "null_count": 0
+  },
+  "artists": {
+    "type": "categorical",
+    "unique_count": 89741,
+    "top_values": [
+      [
+        "6S3JlDAGk3uu3NtZbPnuhS",
+        9
+      ],
+      [
+        "2Ey6v4Sekh3Z0RUSISRosD",
+        8
+      ],
+      [
+        "2kkvB3RNRzwjFdGhaUA0tz",
+        8
+      ],
+      [
+        "5ftfVzSLIi5ZxYdNbRtf41",
+        7
+      ],
+      [
+        "4WJTKbNJQ41zXnb84jSWaj",
+        7
+      ],
+      [
+        "2aaClnypAakdAmLw74JXxB",
+        7
+      ],
+      [
+        "4aqS25F3ywJ9TGnNkOqilC",
+        7
+      ],
+      [
+        "6bzWr3EpSEolVwlbLk58il",
+        7
+      ],
+      [
+        "2vU6bm5hVF2idVknGzqyPL",
+        7
+      ],
+      [
+        "5BI1XqMJK91dsEq0Bfe0Ov",
+        7
+      ]
+    ],
+    "null_count": 0
+  },
+  "album_name": {
+    "type": "categorical",
+    "unique_count": 31438,
+    "top_values": [
+      [
+        "The Beatles",
+        279
+      ],
+      [
+        "George Jones",
+        271
+      ],
+      [
+        "Stevie Wonder",
+        236
+      ],
+      [
+        "Linkin Park",
+        224
+      ],
+      [
+        "Ella Fitzgerald",
+        222
+      ],
+      [
+        "Prateek Kuhad",
+        217
+      ],
+      [
+        "Feid",
+        202
+      ],
+      [
+        "Chuck Berry",
+        190
+      ],
+      [
+        "Håkan Hellström",
+        183
+      ],
+      [
+        "OneRepublic",
+        181
+      ]
+    ],
+    "null_count": 1
+  },
+  "track_name": {
+    "type": "categorical",
+    "unique_count": 46590,
+    "top_values": [
+      [
+        "Alternative Christmas 2022",
+        195
+      ],
+      [
+        "Feliz Cumpleaños con Perreo",
+        184
+      ],
+      [
+        "Metal",
+        143
+      ],
+      [
+        "Halloween con perreito",
+        123
+      ],
+      [
+        "Halloween Party 2022",
+        115
+      ],
+      [
+        "The Complete Hank Williams",
+        111
+      ],
+      [
+        "Fiesta portatil",
+        110
+      ],
+      [
+        "Frescura y Perreo",
+        106
+      ],
+      [
+        "Esto me suena a Farra",
+        105
+      ],
+      [
+        "Perreo en Halloween",
+        103
+      ]
+    ],
+    "null_count": 1
+  },
+  "popularity": {
+    "type": "numeric",
+    "min": null,
+    "max": 20202020.0,
+    "mean": 141890.66216216216,
+    "stddev": 1660377.384053878,
+    "non_null_count": 148
+  },
+  "duration_ms": {
+    "type": "numeric",
+    "min": null,
+    "max": 100.0,
+    "mean": 33.25747808827921,
+    "stddev": 22.305611991797402,
+    "non_null_count": 113866
+  },
+  "explicit": {
+    "type": "boolean",
+    "distribution": {},
+    "null_count": 114000
+  },
+  "danceability": {
+    "type": "numeric",
+    "min": null,
+    "max": 1095053.0,
+    "mean": 174539.62601626015,
+    "stddev": 160139.3334425767,
+    "non_null_count": 123
+  },
+  "energy": {
+    "type": "numeric",
+    "min": null,
+    "max": 549809.0,
+    "mean": 31.798216588376846,
+    "stddev": 2786.30072253283,
+    "non_null_count": 113893
+  },
+  "key": {
+    "type": "numeric",
+    "min": 25.0,
+    "max": 175066.0,
+    "mean": 101977.0,
+    "stddev": 91020.01151944554,
+    "non_null_count": 3
+  },
+  "loudness": {
+    "type": "numeric",
+    "min": null,
+    "max": 165440.0,
+    "mean": 6.756803697069117,
+    "stddev": 490.00327508285176,
+    "non_null_count": 113993
+  },
+  "mode": {
+    "type": "numeric",
+    "min": null,
+    "max": 471050.0,
+    "mean": 9262.441176470587,
+    "stddev": 57152.468120188634,
+    "non_null_count": 102
+  },
+  "speechiness": {
+    "type": "numeric",
+    "min": -37.264,
+    "max": 204093.0,
+    "mean": 2.41191877642683,
+    "stddev": 604.4858664980369,
+    "non_null_count": 113994
+  },
+  "acousticness": {
+    "type": "numeric",
+    "min": -40.046,
+    "max": 111733.0,
+    "mean": 1.0604133478367488,
+    "stddev": 330.9303651179334,
+    "non_null_count": 113996
+  },
+  "instrumentalness": {
+    "type": "numeric",
+    "min": -23.089,
+    "max": 20.0,
+    "mean": 0.313989349480426,
+    "stddev": 0.34755933657867805,
+    "non_null_count": 113997
+  },
+  "liveness": {
+    "type": "numeric",
+    "min": -15.988,
+    "max": 162800.0,
+    "mean": 1.584854351802899,
+    "stddev": 482.17163282937076,
+    "non_null_count": 114000
+  },
+  "valence": {
+    "type": "numeric",
+    "min": -22.185,
+    "max": 179626.0,
+    "mean": 2.701621193663078,
+    "stddev": 614.7802522287266,
+    "non_null_count": 113999
+  },
+  "tempo": {
+    "type": "numeric",
+    "min": -16.853,
+    "max": 2.0,
+    "mean": 0.47391282564869225,
+    "stddev": 0.2644267741711888,
+    "non_null_count": 113998
+  },
+  "time_signature": {
+    "type": "numeric",
+    "min": 1.0,
+    "max": 1.0,
+    "mean": 1.0,
+    "stddev": null,
+    "non_null_count": 1
+  },
+  "track_genre": {
+    "type": "categorical",
+    "unique_count": 117,
+    "top_values": [
+      [
+        "4",
+        101763
+      ],
+      [
+        "3",
+        9166
+      ],
+      [
+        "5",
+        1811
+      ],
+      [
+        "1",
+        965
+      ],
+      [
+        "0",
+        163
+      ],
+      [
+        "134.882",
+        6
+      ],
+      [
+        "95.222",
+        4
+      ],
+      [
+        "73.48",
+        3
+      ],
+      [
+        "94.024",
+        3
+      ],
+      [
+        "0.0393",
+        2
+      ]
+    ],
+    "null_count": 0
+  }
+}

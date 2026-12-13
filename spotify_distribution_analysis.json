@@ -1,0 +1,177 @@
+{
+  "total_rows": 114000,
+  "columns": {
+    "track_id": {
+      "type": "string",
+      "non_null": 114000,
+      "distinct": 89741
+    },
+    "artists": {
+      "type": "string",
+      "non_null": 113999,
+      "distinct": 31437
+    },
+    "album_name": {
+      "type": "string",
+      "non_null": 113999,
+      "distinct": 46589
+    },
+    "track_name": {
+      "type": "string",
+      "non_null": 113999,
+      "distinct": 73589
+    },
+    "popularity": {
+      "type": "numeric",
+      "non_null": 113866,
+      "distinct": 101,
+      "min": 0.0,
+      "max": 100.0,
+      "mean": 33.25747808827921,
+      "stddev": 22.305611991797402,
+      "median": 34.0
+    },
+    "duration_ms": {
+      "type": "numeric",
+      "non_null": 113964,
+      "distinct": 50679,
+      "min": 0.0,
+      "max": 5237295.0,
+      "mean": 227862.5020445053,
+      "stddev": 107405.90168928802,
+      "median": 211862.0
+    },
+    "explicit": {
+      "type": "boolean",
+      "non_null": 113866,
+      "distinct": 2,
+      "true": 9747,
+      "false": 104119
+    },
+    "danceability": {
+      "type": "numeric",
+      "non_null": 113893,
+      "distinct": 1197,
+      "min": 0.0,
+      "max": 549809.0,
+      "mean": 31.798216588376846,
+      "stddev": 2786.30072253283,
+      "median": 0.579
+    },
+    "energy": {
+      "type": "numeric",
+      "non_null": 113967,
+      "distinct": 2082,
+      "min": 0.0,
+      "max": 175066.0,
+      "mean": 3.326008399599874,
+      "stddev": 647.3986692005657,
+      "median": 0.682
+    },
+    "key": {
+      "type": "numeric",
+      "non_null": 113870,
+      "distinct": 15,
+      "min": 0.0,
+      "max": 165440.0,
+      "mean": 6.763835953280056,
+      "stddev": 490.26780486254177,
+      "median": 5.0
+    },
+    "loudness": {
+      "type": "numeric",
+      "non_null": 113995,
+      "distinct": 19468,
+      "min": -49.531,
+      "max": 471050.0,
+      "mean": 0.05128661730773746,
+      "stddev": 1723.6389524006324,
+      "median": -7.038
+    },
+    "mode": {
+      "type": "numeric",
+      "non_null": 113893,
+      "distinct": 11,
+      "min": 0.0,
+      "max": 204093.0,
+      "mean": 2.4303337342944693,
+      "stddev": 604.753481456166,
+      "median": 1.0
+    },
+    "speechiness": {
+      "type": "numeric",
+      "non_null": 113996,
+      "distinct": 1516,
+      "min": -40.046,
+      "max": 111733.0,
+      "mean": 1.0604133478367488,
+      "stddev": 330.9303651179334,
+      "median": 0.0486
+    },
+    "acousticness": {
+      "type": "numeric",
+      "non_null": 113997,
+      "distinct": 5066,
+      "min": -23.089,
+      "max": 20.0,
+      "mean": 0.313989349480426,
+      "stddev": 0.34755933657867805,
+      "median": 0.163
+    },
+    "instrumentalness": {
+      "type": "numeric",
+      "non_null": 114000,
+      "distinct": 5353,
+      "min": -15.988,
+      "max": 162800.0,
+      "mean": 1.584854351802899,
+      "stddev": 482.17163282937076,
+      "median": 3.59e-05
+    },
+    "liveness": {
+      "type": "numeric",
+      "non_null": 113999,
+      "distinct": 1759,
+      "min": -22.185,
+      "max": 179626.0,
+      "mean": 2.701621193663078,
+      "stddev": 614.7802522287266,
+      "median": 0.131
+    },
+    "valence": {
+      "type": "numeric",
+      "non_null": 113998,
+      "distinct": 1801,
+      "min": -16.853,
+      "max": 2.0,
+      "mean": 0.47391282564869225,
+      "stddev": 0.2644267741711888,
+      "median": 0.46
+    },
+    "tempo": {
+      "type": "numeric",
+      "non_null": 114000,
+      "distinct": 45694,
+      "min": -16.92,
+      "max": 243.372,
+      "mean": 122.0235778473682,
+      "stddev": 30.244475546628724,
+      "median": 121.97
+    },
+    "time_signature": {
+      "type": "numeric",
+      "non_null": 113868,
+      "distinct": 5,
+      "min": 0.0,
+      "max": 5.0,
+      "mean": 3.904257561386869,
+      "stddev": 0.43175497414635605,
+      "median": 4.0
+    },
+    "track_genre": {
+      "type": "string",
+      "non_null": 114000,
+      "distinct": 152
+    }
+  }
+}
